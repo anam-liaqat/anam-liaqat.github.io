@@ -16,7 +16,7 @@
   <h1 id="art-title"></h1>
   <p class="artist" id="art-artist"></p>
   <button class="btn" id="btn-start">Tap to start</button>
-  <p class="note">Allow the camera, then point your phone at the artwork. Turn your sound on.</p>
+  <p class="note" id="start-note">Allow the camera, then point your phone at the artwork. Turn your sound on.</p>
   <p class="warn" id="start-inapp" hidden>For the camera view, open this page in Safari or Chrome.</p>
   <button class="link" id="btn-plain-start">Watch without the camera</button>
 </section>
@@ -35,7 +35,9 @@
 </section>
 
 <section class="screen" id="screen-plain" hidden>
+  <p class="artist" id="plain-title"></p>
   <div id="plain-holder"></div>
+  <button class="link" id="btn-plain-next" hidden>Next artwork</button>
   <button class="link" id="btn-ar-from-plain">Use the camera on the artwork</button>
 </section>
 
