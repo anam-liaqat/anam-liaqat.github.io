@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#14110d">
+<title>Unstill Life - Anam Liaqat</title>
+<meta property="og:title" content="Unstill Life - Anam Liaqat">
+<meta property="og:image" content="poster.jpg">
+<link rel="stylesheet" href="../player/player.css">
+</head>
+<body>
+
+<section class="screen" id="screen-start">
+  <img class="poster" id="start-poster" alt="">
+  <h1 id="art-title"></h1>
+  <p class="artist" id="art-artist"></p>
+  <button class="btn" id="btn-start">Tap to start</button>
+  <p class="note">Allow the camera, then point your phone at the artwork. Turn your sound on.</p>
+  <p class="warn" id="start-inapp" hidden>For the camera view, open this page in Safari or Chrome.</p>
+  <button class="link" id="btn-plain-start">Watch without the camera</button>
+</section>
+
+<section class="screen" id="screen-ar" hidden>
+  <div id="ar-container"></div>
+  <div id="ar-offscreen"><video id="ar-video" playsinline webkit-playsinline></video></div>
+  <div class="bar top">
+    <button class="chip" id="btn-back">Back</button>
+    <button class="chip" id="btn-sound" aria-pressed="false">Sound on</button>
+  </div>
+  <div id="ar-hint">
+    <span id="ar-hint-text"></span>
+    <button class="link" id="btn-plain-ar">Watch without the camera</button>
+  </div>
+</section>
+
+<section class="screen" id="screen-plain" hidden>
+  <div id="plain-holder"></div>
+  <button class="link" id="btn-ar-from-plain">Use the camera on the artwork</button>
+</section>
+
+<section class="screen" id="screen-error" hidden>
+  <h1>Camera not available</h1>
+  <p class="note" id="error-text"></p>
+  <p class="warn" id="error-inapp" hidden>You are inside an app's browser. Open this page in Safari or Chrome for the camera view.</p>
+  <p style="margin-top:26px"><button class="btn" id="btn-retry">Try again</button></p>
+  <button class="link" id="btn-plain-error">Watch the video</button>
+</section>
+
+<script>
+window.AR_ARTWORK = {"title":"Unstill Life","artist":"Anam Liaqat","target":"target.mind","video":"video.mp4","audio":"audio.m4a","poster":"poster.jpg","aspect":1.19347,"loop":true};
+</script>
+<script src="../player/player.js"></script>
+</body>
+</html>
